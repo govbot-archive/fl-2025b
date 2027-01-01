@@ -1,0 +1,14 @@
+{
+  "name": "Senate",
+  "classification": "upper",
+  "parent_id": "1a57cd32-0590-11f2-af41-be5aab176200",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  }
+}

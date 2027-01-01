@@ -1,0 +1,510 @@
+{
+  "legislative_session": "2025B",
+  "identifier": "HB 1B",
+  "title": "Immigration",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "appropriations",
+    "crimes",
+    "criminal procedure and corrections",
+    "electors and elections",
+    "executive branch",
+    "k-20 education code",
+    "labor",
+    "military affairs and related matters",
+    "motor vehicles",
+    "public business",
+    "public health",
+    "regulation of professions and occupations"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Immigration;  Revises provisions related to immigration including identification of chief immigration officer & creation of Office of State Immigration Enforcement , duties, responsibilities, & requirements for such officer & office; creation of a grant program for certain purposes; noncitizen voting; noncitizen employment; drivers license & identification cards for noncitizens; immigration detainers; release of noncitizens from custody; cooperation & coordination with federal authorities & enforcement of immigration laws; emergencies related to immigration; & scholarships for noncitizens.\r\n        \r\nAPPROPRIATION:\r\n$515,030,239"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2025b-hb1b"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Referred to Select Committee on Illegal Immigration A",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Referred to Select Committee on Illegal Immigration B",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Referred to Select Committee on Illegal Immigration C",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Now in Select Committee on Illegal Immigration A",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Added to Select Committee on Illegal Immigration A agenda",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Added to Select Committee on Illegal Immigration C agenda",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Added to Select Committee on Illegal Immigration B agenda",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Favorable by Select Committee on Illegal Immigration A (Amended)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Reported out of Select Committee on Illegal Immigration A",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Now in Select Committee on Illegal Immigration B",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Favorable by Select Committee on Illegal Immigration B",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Reported out of Select Committee on Illegal Immigration B",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Now in Select Committee on Illegal Immigration C",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Favorable by Select Committee on Illegal Immigration C",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Reported out of Select Committee on Illegal Immigration C",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Bill released to House Calendar",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Bill added to Special Order Calendar (1/28/2025)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "1st Reading (Original Filed Version)",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Read 2nd time",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Amendment 369839 Failed",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Amendment 054893 Failed",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Amendment 854375 Failed",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Amendment 624465 Failed",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Placed on 3rd reading",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Added to Third Reading Calendar",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Substituted SB 2",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    },
+    {
+      "description": "Laid on Table,  refer to CS/SB 2-B",
+      "date": "2025-01-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T03:30:58Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McClure",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"McClure\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1B/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "636817 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/636817/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "614153 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/614153/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "576481 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/576481/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "255409 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/255409/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "369839 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/369839/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "054893 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/054893/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "854375 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/854375/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "780231 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/780231/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "725695 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/725695/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "624465 - Amendment to H 1B Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2025B/1/Amendment/624465/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "14.23",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2024/14.23"
+    },
+    {
+      "publication": "Florida Chapter Law",
+      "citation": "2023-3",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": "http://laws.flrules.org/2023/3"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2025B/1B/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2027-01-01T03:30:58Z"
+  }
+}
